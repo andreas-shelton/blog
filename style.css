@@ -195,6 +195,19 @@ nav {
   display: block;
 }
 
+.block-image-four {
+
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 0.75rem;
+}
+
+.block-image-four img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 /* Text block */
 .block-text p {
   font-family: 'Times New Roman', Times, serif;
