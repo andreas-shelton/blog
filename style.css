@@ -100,7 +100,14 @@ nav {
 
 /* ─── Archive / Index Page ───────────────────────────── */
 .archive {
-  max-width: 50%;
+  max-width: 30%;
+}
+
+hr {
+height: 1px;
+color: rgba(0, 0, 0, 0.5);
+background-color: black;
+border: none;
 }
 
 .post-list {
